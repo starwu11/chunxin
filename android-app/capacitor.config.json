@@ -3,7 +3,7 @@
   "appName": "膜登时代",
   "webDir": "www",
   "server": {
-    "url": "http://124.71.185.131:8080",
+    "url": "https://cloud.mdsd-car.com",
     "cleartext": true
   },
   "android": {
